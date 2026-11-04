@@ -27,7 +27,11 @@
       <img src="images/logo.png" alt="Snoopy Logo">
     </div>
 
-    <nav class="nav-links">
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="primary-navigation" aria-label="Navegación principal">
       <a href="#" class="active">About</a>
       <a href="#">Comics</a>
       <a href="#">Characters</a>
@@ -61,7 +65,9 @@
         <span class="paw-icon">🐾</span> Characters
       </h2>
 
-      <div class="characters-grid">
+      <div class="characters-carousel">
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Personajes anteriores" aria-controls="characters-track"><i data-lucide="chevron-left"></i></button>
+        <div class="characters-grid" id="characters-track" tabindex="0" aria-label="Personajes">
         <!-- Tarjeta 1: Snoopy -->
         <div class="character-card bg-blue">
           <div class="char-img-wrap">
@@ -109,6 +115,8 @@
             <a href="#" class="circle-btn btn-purple-dark">&rarr;</a>
           </div>
         </div>
+      </div>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Siguientes personajes" aria-controls="characters-track"><i data-lucide="chevron-right"></i></button>
       </div>
     </section>
 
