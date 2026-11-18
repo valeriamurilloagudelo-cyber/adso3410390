@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADSO_3410390</title>
+    <link rel="stylesheet" href="../src/css/master.css">
+</head>
+<body class="mainmenu home">
+    
+    
+   <main>
+    
+    <header>
+        <h1>02-methods-mathematics</h1>
+        <img src="imgs/" width="300" alt="Imagen de perfil de Valeria Murillo ">
+        <h3>use math methods for advanced</h3>
+    </header>
+    <section>
+        <h2>coin Toss</h2>
+        <output></output>
+        <button class="btnCoin">Play</button>
+    </section>
+
+   </main>
+   <script>
+    //Elements
+    const output = document .querySelector("output");
+    const btnCoin = document .querySelector(".btnCoin");
+
+    btnCoin .addEventListener("click" , () => {
+        output.style.fontSize = "4rem";
+        output .textContent = Math.round(Math.random());
+
+    });
+
+   </script>
+
+<div class="music"><label for="musicaFondo">Música de fondo</label></div>
+   </main>
+   <script src="src/js/home.js" defer></script>
+</body>
+</html>
