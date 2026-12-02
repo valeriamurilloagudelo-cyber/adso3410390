@@ -84,13 +84,7 @@
                             transform: scale(1.1);
                         }
                     }
-
-
-
-
                 }
-
-                
             }
 
             @keyframes animCoin {
@@ -137,9 +131,9 @@
             <h2>StopWatch (Count-Up)</h2>
             <div class="btnCounter">click</div>
 
-
         </section>
     </main>
+
     <script>
         // Elements
         const coin       = document.getElementById('coin');
@@ -148,7 +142,7 @@
 
 
         // Events
-        
+
         btnPlay.addEventListener('click', function(){
             coin.style.animation = 'none';
             void coin.offsetHeight; // Trigger reflow to restart the animation
@@ -158,11 +152,37 @@
             coin.className = rs === 1 ? 'heads' : 'tails';
             coin.style.animation = 'animCoin 0.8s ease-in 1';
         });
+
+
+        // Counter interval
+        let intervalCounter;
+
         btnCounter.addEventListener('click', function(){
+
             const elemnt = this;
+
+            // Clear previous interval
+            clearInterval(intervalCounter);
+
+            const rnd = Math.ceil(Math.random() * 60);
             let count = 1;
-            });
+
+            const interval = setInterval(function(){
+
+                elemnt.textContent = count;
+
+                if(count >= rnd) {
+                    clearInterval(interval);
+                }
+
+                count++;
+
+            }, 50);
+
+            intervalCounter = interval;
+
         });
+
     </script>
 
 </body>
